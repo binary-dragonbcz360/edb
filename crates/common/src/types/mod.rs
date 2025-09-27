@@ -17,6 +17,9 @@
 mod abi;
 pub use abi::*;
 
+mod breakpoint;
+pub use breakpoint::*;
+
 mod code;
 pub use code::*;
 
